@@ -649,8 +649,9 @@ hash = "4c805b5c2cbb727c02d98e18190b70b0ce3f1352a1340a71ad61bf6aac5decff"
 metafile = true
 
 [[files]]
-file = "mods/productivemetalworks-1.21.1-1.15.1.jar"
-hash = "100132424f9659b76fd1326a8f0068a58b91d6d94351d47484b5b9cee394e812"
+file = "mods/productive-metalworks.pw.toml"
+hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
+metafile = true
 
 [[files]]
 file = "mods/prometheus-neoforge-1.21.1-1.2.5.pw.toml"
@@ -698,10 +699,6 @@ hash = "9687ad189b2a362ff55dd3a169073bee88c204793b3e234157aa173cf3bb373d"
 metafile = true
 
 [[files]]
-file = "mods/sgearmetalworks-1.21.1-1.5.0.jar.disabled"
-hash = "a8d3512f94cf4df1c2f5881dd59401b754f30d352e96b3c49772cebd527a2615"
-
-[[files]]
 file = "mods/shield_api-neoforge-2.2.0.pw.toml"
 hash = "3235e305c3887e83c7ce662a91f053a5a936e31479368adfd3cf026689935894"
 metafile = true
@@ -712,8 +709,18 @@ hash = "5eb21161ad2730d710ab6ddac24aad979c30a45123a12f7fee340342502ce006"
 metafile = true
 
 [[files]]
+file = "mods/silent-gear-metalworks.pw.toml"
+hash = "07ef9dc9aaec17f47b839b3a1063744b89a7a859177e8fc208c4e2b3223c718a"
+metafile = true
+
+[[files]]
 file = "mods/silent-lib-1.21.1-neoforge-10.6.0.pw.toml"
 hash = "3122d38bbce2fc1f342f1d77b5fae075bc860beb30952e166024314c214dec0d"
+metafile = true
+
+[[files]]
+file = "mods/silent-lib.pw.toml"
+hash = "c69dcffbc7e5fd5a78a8292d696d589be53e9a6c3edbb8317d9fc441b54589f9"
 metafile = true
 
 [[files]]
