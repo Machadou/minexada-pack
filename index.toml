@@ -296,8 +296,8 @@ hash = "1002d853999c1e9b556adb77062d200df1fb206a22379f1d056b8cc549a3f1ee"
 metafile = true
 
 [[files]]
-file = "mods/architectury-13.0.12-neoforge.pw.toml"
-hash = "5654bb4d0618860abe3f10413034f2f4246c541642043f0240406fdc2b32f223"
+file = "mods/architectury-api.pw.toml"
+hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
@@ -338,6 +338,11 @@ metafile = true
 [[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.68.pw.toml"
 hash = "55b45a7373925a1c5ee4ade9c064f903b353ea719b6737de6cf74c1a44bb7ea5"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
 
 [[files]]
@@ -486,8 +491,19 @@ hash = "c2a007abd9ecbf77c9960f7a73b8bae82421ce1d24d02a82f9d2917bc4f88571"
 metafile = true
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.41.jar"
-hash = "c77728d73d363f50736c0e1ef071fd32f9743883e9352684737f352fcc042a7a"
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
 
 [[files]]
 file = "mods/ftb-ultimine-neoforge-2101.1.17.jar"
@@ -549,6 +565,11 @@ hash = "4fe9119118842b4a530a4bdc8c8ade9fc5e2a6b90c530a94b5de00d531a552db"
 metafile = true
 
 [[files]]
+file = "mods/jei.pw.toml"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
+metafile = true
+
+[[files]]
 file = "mods/jewelry-neoforge-2.5.2+1.21.1.pw.toml"
 hash = "32801e428f2995f200314224da973e6f9c544634a8406bede5a71c2e8cef155e"
 metafile = true
@@ -561,6 +582,11 @@ metafile = true
 [[files]]
 file = "mods/kotlinforforge-5.14.0-all.pw.toml"
 hash = "de69b0276bc74dfd36e19ea941766c1857f4dfa93680cae74441a913ef166e68"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
 metafile = true
 
 [[files]]
@@ -601,6 +627,11 @@ metafile = true
 [[files]]
 file = "mods/melody_neoforge_1.0.10_MC_1.21.pw.toml"
 hash = "1a3f1764ac605cd01d08600616be374fe78df01154ff9ebc2f1d31e8be5caa71"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "5ebab29291cceed078968be93ba7989361549603eb786399c5670d00febc0fd5"
 metafile = true
 
 [[files]]
@@ -649,6 +680,11 @@ hash = "4c805b5c2cbb727c02d98e18190b70b0ce3f1352a1340a71ad61bf6aac5decff"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
+metafile = true
+
+[[files]]
 file = "mods/productive-metalworks.pw.toml"
 hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
 metafile = true
@@ -686,6 +722,11 @@ metafile = true
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "6b5d01023a4d9551cd4eb03d63c8e47b5fb6489fda47a88367106d1983e0c23d"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
