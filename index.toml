@@ -565,6 +565,11 @@ hash = "4fe9119118842b4a530a4bdc8c8ade9fc5e2a6b90c530a94b5de00d531a552db"
 metafile = true
 
 [[files]]
+file = "mods/jamd.pw.toml"
+hash = "d79e4f41f50658be56d750bc32f3be1033c35cd9597bc599c89bc3fda7a54e82"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
@@ -857,6 +862,11 @@ metafile = true
 [[files]]
 file = "mods/toms_storage-1.21-2.4.2.pw.toml"
 hash = "3c73296b01ee3221eb8722b8c25d304ae0cbabb4564341e5a483706d1b24ee0a"
+metafile = true
+
+[[files]]
+file = "mods/trenzalore.pw.toml"
+hash = "97b31515b4ea9f529c8d41770bc4e584321929b014bd5ab460905114de17492b"
 metafile = true
 
 [[files]]
