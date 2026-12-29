@@ -1,0 +1,5 @@
+.git/**
+.gitignore
+.packwizignore
+README.md
+packwiz.exe

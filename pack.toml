@@ -1,0 +1,13 @@
+name = "Minexada"
+author = "Machado"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ace10b9b8a4931a12c3f7c0f4711f63f2c948f2b3678a6d0711b466b8db17ef8"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"
