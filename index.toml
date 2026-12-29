@@ -426,6 +426,11 @@ hash = "238ce8b1a40253db4b19cdc8f3005deb5a92cb79a61b70f60c0931ebd84683e5"
 metafile = true
 
 [[files]]
+file = "mods/easy-auto-cycler.pw.toml"
+hash = "f16b7997b6d1aa2bcd4e982c4268faab300a5f81d9962a6dc751b7d64071d88e"
+metafile = true
+
+[[files]]
 file = "mods/elytraslot-neoforge-9.0.2+1.21.1.pw.toml"
 hash = "0f2465cec28f77df96c824744ec81fe992b961f335674f11fc9bc30e6ecfd9e2"
 metafile = true
@@ -862,6 +867,11 @@ metafile = true
 [[files]]
 file = "mods/toms_storage-1.21-2.4.2.pw.toml"
 hash = "3c73296b01ee3221eb8722b8c25d304ae0cbabb4564341e5a483706d1b24ee0a"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "4c2ebca514c1361d66b449611059a1d4024be6cf5cc33ca3ed274bc355109dae"
 metafile = true
 
 [[files]]
