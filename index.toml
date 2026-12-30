@@ -910,11 +910,6 @@ hash = "20d776ebce2b0953269cf9042da6dd786472b237c30a9cf10eefa1f438edb853"
 metafile = true
 
 [[files]]
-file = "mods/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.pw.toml"
-hash = "be74d94ff48a13c39775dd349ea1f87e7b646fb9da97feb1b1da374e162877f3"
-metafile = true
-
-[[files]]
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.pw.toml"
 hash = "7b7b7b5dd973a1ec6fc3a63c85e8fcd99ae5952fb2f7c29549f71dadf8a4d180"
 metafile = true
