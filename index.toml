@@ -381,6 +381,11 @@ hash = "9e2d8e41c8ee9987c0810f770b88dd7b14896b9c94cae06074822642c83a9e35"
 metafile = true
 
 [[files]]
+file = "mods/colorful-hearts.pw.toml"
+hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
+metafile = true
+
+[[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.pw.toml"
 hash = "86a745ff5c428c64887c8aaf015cb18f18021eea5459445cddf96c6c9735045d"
 metafile = true
