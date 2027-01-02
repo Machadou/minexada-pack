@@ -406,6 +406,16 @@ hash = "504aa209ba1265d2febb1129da4c2afe519490e1afc6f3e3bab8c8de414a2303"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "c61cc254a8733b8a310bcdb4109f3c4ef84ee13b550b0bcbc6b4244ecf542f06"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "9a44ab779852c58feb4c282365b3d81bb2b703eb1c9ca2a784b4a8b0fff61301"
+metafile = true
+
+[[files]]
 file = "mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.pw.toml"
 hash = "49b9842a4a328ca45759a560d2d81c1b38fac36c64a7e9e4b5b4783894554145"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Create: Dragons Plus"
+filename = "CreateDragonsPlus-1.11.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23b51613302186856432a1b95934eeeb844c5925"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10672185
+project-id = 1216624
